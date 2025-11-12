@@ -1,0 +1,58 @@
+.intro {
+//   position: relative;
+
+  &__title {
+    font-size: 1.8rem;
+    line-height: 1.3;
+
+    strong {
+      font-weight: 700;
+    }
+  }
+
+  &__flower {
+    img{
+        max-width: 120px;
+        padding-bottom: 30px;
+    }
+  }
+}
+
+.profile__image {
+  width: 100%;
+  border-radius: $radius;
+  object-fit: cover;
+}
+
+.projects {
+  &__image {
+    width: 100%;
+    border-radius: $radius;
+    margin-top: 10px;
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+
+  &__list li {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+}
+
+.contact {
+  @include flex-center;
+  flex-direction: column;
+}
+.socials {
+  display: flex;           
+  justify-content: space-between; 
+
+  a {
+    text-decoration: none;
+    color: $color-text;
+  }
+}
+

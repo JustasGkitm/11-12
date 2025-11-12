@@ -1,0 +1,98 @@
+body {
+  background-color: $color-bg;
+  font-family: $font-main;
+  color: $color-text;
+  margin-top: 20px;
+  padding: 10px 110px 10px;
+}
+
+.header {
+  background-color: $color-card;
+  border-radius: $radius;
+
+  &__logo {
+    font-weight: 500;
+    font-size: 25px;
+  }
+
+  .nav__list a {
+    text-decoration: none;
+    color: $color-text;
+    font-weight: 500;
+     font-size: 16px;
+  }
+  .nav__list li{
+    list-style: none;
+  }
+}
+
+.card {
+//   background: $color-card; 
+  background-color: $color-card !important;  
+  border-radius: $radius;
+  border: none;
+  @include shadow;
+  padding: 30px;  
+}
+
+
+
+
+
+//------------------------------------------------------------------------------
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+}
+
+/* Layout positions */
+.intro {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+}
+
+.profile {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+}
+
+.projects {
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+}
+
+.about {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+}
+
+.contact {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+}
+
+.socials {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+}
+
+
+
+/* Responsive (tablet & mobile) */
+@media (max-width: 992px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projects {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
